@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  border-color: #21262d;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #0d1117;
+  background-image: radial-gradient(circle at 20% 0%, #18243a 0%, #0d1117 42%);
+  color: #e6edf3;
+  font-family: var(--font-body), "IBM Plex Sans", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), "Space Grotesk", sans-serif;
+  letter-spacing: -0.01em;
+}
+
+a {
+  color: #7dc3ff;
+}
+
+section {
+  scroll-margin-top: 6rem;
+}

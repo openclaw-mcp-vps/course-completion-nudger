@@ -1,0 +1,77 @@
+{
+  "campaigns": [
+    {
+      "id": "cmp-inactivity-001",
+      "name": "Re-Engage After 5 Days",
+      "triggerType": "inactivity",
+      "thresholdDays": 5,
+      "channel": "email",
+      "subject": "{{name}}, your {{courseTitle}} momentum is waiting",
+      "messageTemplate": "Hi {{name}}, you were making progress in {{courseTitle}} and are {{progressPercent}}% complete. Jump back in today to keep your streak alive.",
+      "isActive": true,
+      "createdAt": "2026-04-25T00:00:00.000Z",
+      "updatedAt": "2026-04-25T00:00:00.000Z"
+    },
+    {
+      "id": "cmp-deadline-001",
+      "name": "Deadline Saver",
+      "triggerType": "deadline",
+      "deadlineHours": 72,
+      "channel": "both",
+      "subject": "Final push: finish {{courseTitle}} before your deadline",
+      "messageTemplate": "You are {{progressPercent}}% through {{courseTitle}}. Your deadline is close, and one focused session can move you past the finish line.",
+      "isActive": true,
+      "createdAt": "2026-04-25T00:00:00.000Z",
+      "updatedAt": "2026-04-25T00:00:00.000Z"
+    }
+  ],
+  "students": [
+    {
+      "id": "sp-teachable-001",
+      "platform": "teachable",
+      "courseId": "course-sales-bootcamp",
+      "courseTitle": "Sales Funnel Bootcamp",
+      "studentId": "student-1091",
+      "email": "maria.lopez@example.com",
+      "phone": "+14155550123",
+      "name": "Maria Lopez",
+      "progressPercent": 28,
+      "lastActiveAt": "2026-04-17T00:00:00.000Z",
+      "deadlineAt": "2026-04-27T23:00:00.000Z",
+      "createdAt": "2026-04-25T00:00:00.000Z",
+      "updatedAt": "2026-04-25T00:00:00.000Z"
+    },
+    {
+      "id": "sp-thinkific-001",
+      "platform": "thinkific",
+      "courseId": "course-youtube-growth",
+      "courseTitle": "YouTube Growth Masterclass",
+      "studentId": "student-2094",
+      "email": "devin.cho@example.com",
+      "phone": "+14155550124",
+      "name": "Devin Cho",
+      "progressPercent": 67,
+      "lastActiveAt": "2026-04-23T00:00:00.000Z",
+      "deadlineAt": "2026-05-07T00:00:00.000Z",
+      "createdAt": "2026-04-25T00:00:00.000Z",
+      "updatedAt": "2026-04-25T00:00:00.000Z"
+    },
+    {
+      "id": "sp-teachable-002",
+      "platform": "teachable",
+      "courseId": "course-sales-bootcamp",
+      "courseTitle": "Sales Funnel Bootcamp",
+      "studentId": "student-4410",
+      "email": "alina.patel@example.com",
+      "phone": "+14155550125",
+      "name": "Alina Patel",
+      "progressPercent": 91,
+      "lastActiveAt": "2026-04-24T00:00:00.000Z",
+      "deadlineAt": "2026-04-28T00:00:00.000Z",
+      "createdAt": "2026-04-25T00:00:00.000Z",
+      "updatedAt": "2026-04-25T00:00:00.000Z"
+    }
+  ],
+  "nudgeEvents": [],
+  "purchases": []
+}

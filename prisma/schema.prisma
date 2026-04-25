@@ -1,0 +1,54 @@
+// This project intentionally avoids Prisma at runtime to keep deployments simple.
+// Persistent data is stored in data/store.json via lib/db.ts.
+// The reference model below is documentation-only for teams that want a schema map.
+
+model Campaign {
+  id              String
+  name            String
+  triggerType     String
+  thresholdDays   Int?
+  minProgress     Int?
+  deadlineHours   Int?
+  channel         String
+  subject         String
+  messageTemplate String
+  isActive        Boolean
+  createdAt       DateTime
+  updatedAt       DateTime
+}
+
+model StudentProgress {
+  id              String
+  platform        String
+  courseId        String
+  courseTitle     String
+  studentId       String
+  email           String
+  phone           String?
+  name            String
+  progressPercent Float
+  lastActiveAt    DateTime
+  deadlineAt      DateTime?
+  createdAt       DateTime
+  updatedAt       DateTime
+}
+
+model NudgeEvent {
+  id                String
+  campaignId        String
+  studentProgressId String
+  channel           String
+  status            String
+  reason            String
+  message           String
+  provider          String
+  providerMessageId String?
+  sentAt            DateTime
+}
+
+model PurchaseRecord {
+  id        String
+  email     String
+  source    String
+  grantedAt DateTime
+}
